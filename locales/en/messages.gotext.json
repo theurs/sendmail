@@ -1,0 +1,322 @@
+{
+    "language": "en",
+    "messages": [
+        {
+            "id": "Token saved successfully",
+            "message": "Token saved successfully",
+            "translation": "Token saved successfully",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Target (ChatID) saved successfully",
+            "message": "Target (ChatID) saved successfully",
+            "translation": "Target (ChatID) saved successfully",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Error parsing arguments: {Err}",
+            "message": "Error parsing arguments: {Err}",
+            "translation": "Error parsing arguments: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Configuration validation error: {Err}",
+            "message": "Configuration validation error: {Err}",
+            "translation": "Configuration validation error: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Error creating storage: {Err}",
+            "message": "Error creating storage: {Err}",
+            "translation": "Error creating storage: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Error saving token: {Err}",
+            "message": "Error saving token: {Err}",
+            "translation": "Error saving token: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Error saving target (ChatID): {Err}",
+            "message": "Error saving target (ChatID): {Err}",
+            "translation": "Error saving target (ChatID): {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Error getting token: {Err}",
+            "message": "Error getting token: {Err}",
+            "translation": "Error getting token: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Please save token first using: sendtotelegram.exe --set-token YOUR_TOKEN_HERE",
+            "message": "Please save token first using: sendtotelegram.exe --set-token YOUR_TOKEN_HERE",
+            "translation": "Please save token first using: sendtotelegram.exe --set-token YOUR_TOKEN_HERE",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Application execution error: {Err}",
+            "message": "Application execution error: {Err}",
+            "translation": "Application execution error: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "SendMail - Utility for sending messages and files to Telegram",
+            "message": "SendMail - Utility for sending messages and files to Telegram",
+            "translation": "SendMail - Utility for sending messages and files to Telegram",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Usage:",
+            "message": "Usage:",
+            "translation": "Usage:",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "sendtotelegram.exe [options] [text from stdin]",
+            "message": "sendtotelegram.exe [options] [text from stdin]",
+            "translation": "sendtotelegram.exe [options] [text from stdin]",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Options:",
+            "message": "Options:",
+            "translation": "Options:",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Set bot token",
+            "message": "Set bot token",
+            "translation": "Set bot token",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Set ChatID",
+            "message": "Set ChatID",
+            "translation": "Set ChatID",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Send file as document",
+            "message": "Send file as document",
+            "translation": "Send file as document",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Send image as photo",
+            "message": "Send image as photo",
+            "translation": "Send image as photo",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Send audio file",
+            "message": "Send audio file",
+            "translation": "Send audio file",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Send video file",
+            "message": "Send video file",
+            "translation": "Send video file",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Show this help message",
+            "message": "Show this help message",
+            "translation": "Show this help message",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Examples:",
+            "message": "Examples:",
+            "translation": "Examples:",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Token deleted successfully",
+            "message": "Token deleted successfully",
+            "translation": "Token deleted successfully",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Target (ChatID) deleted successfully",
+            "message": "Target (ChatID) deleted successfully",
+            "translation": "Target (ChatID) deleted successfully",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Error deleting token: {Err}",
+            "message": "Error deleting token: {Err}",
+            "translation": "Error deleting token: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Error deleting target (ChatID): {Err}",
+            "message": "Error deleting target (ChatID): {Err}",
+            "translation": "Error deleting target (ChatID): {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Delete saved token",
+            "message": "Delete saved token",
+            "translation": "Delete saved token",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Delete saved ChatID",
+            "message": "Delete saved ChatID",
+            "translation": "Delete saved ChatID",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "All settings deleted successfully",
+            "message": "All settings deleted successfully",
+            "translation": "All settings deleted successfully",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        },
+        {
+            "id": "Error deleting all settings: {Err}",
+            "message": "Error deleting all settings: {Err}",
+            "translation": "Error deleting all settings: {Err}",
+            "translatorComment": "Copied from source.",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ],
+            "fuzzy": true
+        },
+        {
+            "id": "Delete all saved settings",
+            "message": "Delete all saved settings",
+            "translation": "Delete all saved settings",
+            "translatorComment": "Copied from source.",
+            "fuzzy": true
+        }
+    ]
+}

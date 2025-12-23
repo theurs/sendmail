@@ -1,0 +1,48 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+*.o
+*.a
+*.out
+
+# Test binary, build with "go test -c"
+*.test
+
+# Coverage profiles
+*.coverprofile
+
+# Dependency directories (if any)
+vendor/
+
+# Project-specific binaries
+sendtotelegram.exe
+sendtotelegram-gui.exe
+sendmail
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Log files
+*.log
+
+# Environment specific files
+.env
+.config/
+
+output_*.txt

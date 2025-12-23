@@ -1,0 +1,260 @@
+{
+    "language": "ru",
+    "messages": [
+        {
+            "id": "Token saved successfully",
+            "message": "Token saved successfully",
+            "translation": "Токен успешно сохранен"
+        },
+        {
+            "id": "Target (ChatID) saved successfully",
+            "message": "Target (ChatID) saved successfully",
+            "translation": "ChatID успешно сохранен"
+        },
+        {
+            "id": "Token deleted successfully",
+            "message": "Token deleted successfully",
+            "translation": "Токен успешно удален"
+        },
+        {
+            "id": "Target (ChatID) deleted successfully",
+            "message": "Target (ChatID) deleted successfully",
+            "translation": "ChatID успешно удален"
+        },
+        {
+            "id": "Error deleting token: {Err}",
+            "message": "Error deleting token: {Err}",
+            "translation": "Ошибка удаления токена: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Error deleting target (ChatID): {Err}",
+            "message": "Error deleting target (ChatID): {Err}",
+            "translation": "Ошибка удаления ChatID: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "All settings deleted successfully",
+            "message": "All settings deleted successfully",
+            "translation": "Все настройки успешно удалены"
+        },
+        {
+            "id": "Error deleting all settings: {Err}",
+            "message": "Error deleting all settings: {Err}",
+            "translation": "Ошибка удаления всех настроек: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Error parsing arguments: {Err}",
+            "message": "Error parsing arguments: {Err}",
+            "translation": "Ошибка разбора аргументов: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Configuration validation error: {Err}",
+            "message": "Configuration validation error: {Err}",
+            "translation": "Ошибка конфигурации: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Error creating storage: {Err}",
+            "message": "Error creating storage: {Err}",
+            "translation": "Ошибка хранилища: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Error saving token: {Err}",
+            "message": "Error saving token: {Err}",
+            "translation": "Ошибка сохранения токена: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Error saving target (ChatID): {Err}",
+            "message": "Error saving target (ChatID): {Err}",
+            "translation": "Ошибка сохранения ChatID: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Error getting token: {Err}",
+            "message": "Error getting token: {Err}",
+            "translation": "Ошибка получения токена: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "Please save token first using: sendtotelegram.exe --set-token YOUR_TOKEN_HERE",
+            "message": "Please save token first using: sendtotelegram.exe --set-token YOUR_TOKEN_HERE",
+            "translation": "Сначала установите токен: sendtotelegram.exe --set-token ВАШ_ТОКЕН"
+        },
+        {
+            "id": "Application execution error: {Err}",
+            "message": "Application execution error: {Err}",
+            "translation": "Ошибка выполнения: {Err}",
+            "placeholders": [
+                {
+                    "id": "Err",
+                    "string": "%[1]v",
+                    "type": "error",
+                    "underlyingType": "interface{Error() string}",
+                    "argNum": 1,
+                    "expr": "err"
+                }
+            ]
+        },
+        {
+            "id": "SendMail - Utility for sending messages and files to Telegram",
+            "message": "SendMail - Utility for sending messages and files to Telegram",
+            "translation": "SendMail - Утилита для Telegram"
+        },
+        {
+            "id": "Usage:",
+            "message": "Usage:",
+            "translation": "Использование:"
+        },
+        {
+            "id": "sendtotelegram.exe [options] [text from stdin]",
+            "message": "sendtotelegram.exe [options] [text from stdin]",
+            "translation": "sendtotelegram.exe [опции] [текст]"
+        },
+        {
+            "id": "Options:",
+            "message": "Options:",
+            "translation": "Опции:"
+        },
+        {
+            "id": "Set bot token",
+            "message": "Set bot token",
+            "translation": "Установить токен"
+        },
+        {
+            "id": "Set ChatID",
+            "message": "Set ChatID",
+            "translation": "Установить ChatID"
+        },
+        {
+            "id": "Delete saved token",
+            "message": "Delete saved token",
+            "translation": "Удалить сохраненный токен"
+        },
+        {
+            "id": "Delete saved ChatID",
+            "message": "Delete saved ChatID",
+            "translation": "Удалить сохраненный ChatID"
+        },
+        {
+            "id": "Delete all saved settings",
+            "message": "Delete all saved settings",
+            "translation": "Удалить все сохраненные настройки"
+        },
+        {
+            "id": "Send file as document",
+            "message": "Send file as document",
+            "translation": "Отправить как документ"
+        },
+        {
+            "id": "Send image as photo",
+            "message": "Send image as photo",
+            "translation": "Отправить как фото"
+        },
+        {
+            "id": "Send audio file",
+            "message": "Send audio file",
+            "translation": "Отправить аудио"
+        },
+        {
+            "id": "Send video file",
+            "message": "Send video file",
+            "translation": "Отправить видео"
+        },
+        {
+            "id": "Show this help message",
+            "message": "Show this help message",
+            "translation": "Показать справку"
+        },
+        {
+            "id": "Examples:",
+            "message": "Examples:",
+            "translation": "Примеры:"
+        }
+    ]
+}
